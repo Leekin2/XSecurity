@@ -3,6 +3,9 @@
 **Unlocks for the HyperOS Security app, Battery and performance, Game Turbo and the system updater.**
 An LSPosed module for the HyperOS 4 China ROM.
 
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Leekin2)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leekin)
+
 [Türkçe açıklama aşağıda](#türkçe)
 
 ## Why
